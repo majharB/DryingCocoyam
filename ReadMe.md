@@ -14,6 +14,14 @@ Cocoyam tubers were dried under controlled conditions across sixteen independent
 - Evaluate all models under leave-one-batch-out (LOBO) cross-validation
 
 
+## Data availability
+
+The hyperspectral imaging dataset is available on [Zenodo (version v010)](https://doi.org/10.5281/zenodo.22025438). It contains hyperspectral cubes, process metadata, moisture targets and wavelengths. The `Reference` column in `meta_data.csv` identifies measured (`1`) and imputed (`0`) targets; use only measured targets for reported evaluation metrics.
+
+Please cite the dataset:
+
+Ndisya, J. M., Babor, M., Dey, R., Alsatouf, A., Arefi, A., Sturm, B., & Höhne, M. (2026). Hyperspectral Imaging Dataset for Moisture-Content Prediction during Cocoyam (Colocasia esculenta (L.) Schott) Drying (Version v010) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22025438
+
 ## Installation
 
 ```bash
