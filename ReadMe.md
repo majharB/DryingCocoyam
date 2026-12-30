@@ -35,18 +35,23 @@ python src/train/train_cnnlstm.py
 ## 📝 Citation
 
 BibTeX
-```
-@article{babor_2026_drying,
-title={Explainable AI-Driven Sparse Hyperspectral Modeling for Cocoyam Moisture Forecasting},
-author={Babor, M. and Dey, R. and Alsatouf, A. and Ndisya, J. and Arefi, A. and Sturm, B. and H"ohne, M. M.-C.},
-journal={Manuscript submitted for publication.},
-year={2026},
-doi={XXXX}
+
+```bibtex
+@article{babor2027moisture,
+  title = {Moisture forecasting during cocoyam drying: Explainable sparse hyperspectral modeling},
+  author = {Babor, Majharulislam and Dey, Rishab and Alsatouf, Abdulrahman and Ndisya, John and Arefi, Arman and Sturm, Barbara and H{\"o}hne, Marina M.-C.},
+  journal = {Journal of Food Engineering},
+  volume = {427},
+  pages = {113406},
+  year = {2027},
+  doi = {10.1016/j.jfoodeng.2026.113406}
 }
 ```
+
 APA
-```
-Babor, M., Dey, R., Alsatouf, A., Ndisya, J., Arefi, A., Sturm, B. & Höhne, M. M.-C.  (2026). Explainable AI-driven sparse hyperspectral modeling for cocoyam moisture forecasting. Manuscript submitted for publication. https://doi.org/XXXX
+
+```text
+Babor, M., Dey, R., Alsatouf, A., Ndisya, J., Arefi, A., Sturm, B., & Höhne, M. M.-C. (2027). Moisture forecasting during cocoyam drying: Explainable sparse hyperspectral modeling. Journal of Food Engineering, 427, 113406. https://doi.org/10.1016/j.jfoodeng.2026.113406
 ```
 
 
